@@ -106,6 +106,7 @@ Sources of blockchain data for research and analysis.
 - [Kaiko](https://www.kaiko.com/) — Market and on-chain data provider.
 - [CryptoCompare](https://www.cryptocompare.com/) — Data and analytics for crypto markets.
 - [Messari Data](https://messari.io/) — Structured datasets and research.
+- [Historical Exchange Index](https://hei.badjoke-lab.com/) — Registry of 1,075 crypto exchanges, active and gone, recording lifecycle history with archived sources.
 
 ## Research & Resources
 
